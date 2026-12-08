@@ -1,0 +1,18 @@
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Environment secrets
+.env
+
+# Saved local chat logs
+chat_history/*.json
+!chat_history/.gitkeep
+
+# IDE & OS files
+.vscode/
+.DS_Store
+Thumbs.db
